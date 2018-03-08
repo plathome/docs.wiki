@@ -1,27 +1,29 @@
 # Quick Start
 ## Requirements
-* Web client  
-Google Chrome or Firefox
+* Web browser  
+Google Chrome or Firefox  
+* serial connection application  
+* ssh client  
 
-## Preparements
+## Preparation
 connect AC adapter and power on automatically  
 
-* Connection with Wi-Fi  
+### Connection with Wireless network  
 1. Connect with the following information  
-SSID : iotfamily_***SERIALNUMBER***  
+SSID : iotfamily_***SERIAL_NUMBER***  
 Password : openblocks  
 
-    ***SERIALNUMBER*** is on back of the body.
+    ***SERIAL_NUMBER*** is on back of the body.
 
 1. Access with browser  
     HTTPS : https://192.168.254.254:4430  
     HTTP : http://192.168.254.254:880  
 
-* Connection with wired network  
-1. Connect with ethernet cable
+### Connection with wired network  
+1. Connect with ethernet cable  
 
 1. Setting IP address to client as following  
-192.168.253.0/24
+192.168.253.0/24  
 
 1. Access with browser  
     HTTPS : https://192.168.253.254:4430  
@@ -30,17 +32,41 @@ Password : openblocks
 ## Initial Settings
 
 1. License Agreement  
+Scroll to the end of screen and read contents.  
+If you accept license, select [Agree].  
 
 1. Web UI Administrator Account Settings  
-set username and password
+Input username and password and click [Save].  
 
 1. Network Settings  
-    1. network settings
-    1. enable ssh connection
+    1. network settings  
 
-## ssh connection
+    1. Wireless LAN  
 
-## serial port connection
+    1. Ethernet  
+
+    1. enable ssh connection  
+If you use ssh connection, you need to enable ssh connection.  
+System -> Filter  
+enable ssh
+
+## Login  
+### Login information  
+Login : root  
+Password : 0BSI0T 
+
+### serial port connection  
+1. Connect with USB console cable  
+
+1. Setting serial connection as following  
+Baud rate : 115200bps  
+Data length : 8bits  
+Parity : None  
+Stop : 1bit  
+
+### ssh connection  
+1. connect with ssh client  
+In case you set DHCP at IP address setting, you need to confirm IP address with serial port connection before ssh connection.  
 
 ## Next Step
 
