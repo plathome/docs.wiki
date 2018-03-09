@@ -5,6 +5,7 @@ Google Chrome or Firefox
 * serial connection application  
 * ssh client  
 
+
 ## Preparation
 connect AC adapter and power on automatically  
 
@@ -29,6 +30,7 @@ Password : openblocks
     HTTPS : https://192.168.253.254:4430  
     HTTP : http://192.168.253.254:880  
 
+
 ## Initial Settings
 
 1. License Agreement  
@@ -39,16 +41,19 @@ If you accept license, select [Agree].
 Input username and password and click [Save].  
 
 1. Network Settings  
-    1. network settings  
-
+Set Wireless LAN and/or Ethernet you use.  
     1. Wireless LAN  
 
     1. Ethernet  
 
     1. enable ssh connection  
 If you use ssh connection, you need to enable ssh connection.  
-System -> Filter  
+[System] -> [Filter] tab  
 enable ssh
+
+1. Reboot  
+Reboot for applying settings.  
+
 
 ## Login  
 ### Login information  
@@ -68,6 +73,10 @@ Stop : 1bit
 1. connect with ssh client  
 In case you set DHCP at IP address setting, you need to confirm IP address with serial port connection before ssh connection.  
 
-## Next Step
 
+## Next Step
+[Hands-on to create custom handler]()
+
+
+## Reference
 
