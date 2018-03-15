@@ -1,3 +1,4 @@
+
 **　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　**![](media/image1.png){width="1.5689654418197725in"
 height="0.6078007436570428in"}
 
@@ -104,3 +105,7 @@ height="3.2992125984251968in"}
 |  7  |  localname     | Local name                           | String      |        | Value set in Web UI.
 |  8  |  status        | Beacon status                        | String    |          | Displayed by beacon control type. ("In\'"or "out")
 |  ex |  User define   | User defined                         | String     |         | Value set in Web UI.
+
+
+
+![\[test image\]](https://github.com/plathome/docs/blob/master/image/%E3%81%B5%E3%82%9A%E3%82%89%E3%81%A3%E3%81%A8%E5%90%9B%E3%81%B8%E3%82%99%E3%81%9F1C%E7%B8%A6.jpg)
