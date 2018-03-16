@@ -76,7 +76,7 @@ In case you set DHCP at IP address setting, you need to confirm IP address with 
 
 ## Next Step
 
-* [How to get BLE beacon data](How to get BLE beacon data)
+* [How to get BLE beacon data](How-to-get-BLE-beacon-data)
 * Hands-on to create custom handler
 
 ## Reference
