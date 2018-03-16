@@ -109,3 +109,5 @@ height="3.2992125984251968in"}
 
 
 ![\[test image\]](https://github.com/plathome/docs/blob/master/image/%E3%81%B5%E3%82%9A%E3%82%89%E3%81%A3%E3%81%A8%E5%90%9B%E3%81%B8%E3%82%99%E3%81%9F1C%E7%B8%A6.jpg)
+
+[markdown](/https://github.com/plathome/docs/wiki/test/)
