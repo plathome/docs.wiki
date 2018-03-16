@@ -76,8 +76,8 @@ In case you set DHCP at IP address setting, you need to confirm IP address with 
 
 ## Next Step
 
-* [[How to get BLE beacon data]] 
-* [[Hands-on to create custom handler]]
+* [How to get BLE beacon data](https://github.com/plathome/docs/wiki/How-to-get-BLE-beacon-data)
+* Hands-on to create custom handler
 
 ## Reference
 
